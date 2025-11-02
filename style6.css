@@ -1,0 +1,45 @@
+#as{
+    background-image: url(/6228529.jpg);
+    background-size: cover;
+}
+
+#qw{
+    text-align: center;
+    font-family: cursive;
+
+}
+#B{
+    position: relative;
+    left: 530px;
+    top:  100px;
+    height: 250px;
+    width: 220px;
+    border: 2px solid black;
+    padding-left: 46px;
+    padding-top: 35px;
+    background-color: blue;
+    border-radius: 10px;
+
+}
+.btn1{
+    border: 2px solid rgb(12, 12, 12);
+    height: 40px;
+    width: 40px;
+    border-radius: 5px;
+    background-color: orangered;
+    
+}
+.btn{
+    position: relative;
+    top: 10px;
+    padding: 3px;
+}
+#H{
+    height: 20px;
+    border-radius: 7px;
+    border: solid rgb(1, 1, 2);
+}
+
+.num{
+    background-color: antiquewhite;
+}
